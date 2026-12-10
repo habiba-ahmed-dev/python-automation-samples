@@ -1,0 +1,6 @@
+﻿order_id,customer_name,date,amount,notes
+1001,Ahmed Ali,2026-11-12,250,paid
+1002,Sara Hassan,2026-11-13,120,paid
+1003,Mohamed Salah,2026-11-13,300,pending
+1004,Nour Adel,2026-11-14,90,paid
+1005,Nour Adel,2026-11-14,90,paid
