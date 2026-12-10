@@ -1,6 +1,6 @@
 # python-automation-samples
 
-Three small Python scripts I use for everyday automation work. Standard library only, no installs needed, each one runs on its own.
+Standalone sample Python scripts for common automation tasks: scraping one table from a public page, cleaning a messy CSV or Excel file, and pulling data from a public API. They are examples to read, run and adapt, not a record of client work. The CSV examples run with nothing extra installed; `clean_data.py` needs `openpyxl` only when the input is an `.xlsx` file.
 
 | Script | What it does |
 | --- | --- |
